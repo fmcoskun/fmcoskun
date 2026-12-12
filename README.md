@@ -60,6 +60,7 @@ Sorted by creation date, newest first (oluşturulma tarihine göre, en yeniden e
 
 | Created | Repository |
 |---|---|
+| 2026-12-12 | [excel-insight-agent](https://github.com/fmcoskun/excel-insight-agent) |
 | 2026-11-11 | [retro-crt-terminal-studio](https://github.com/fmcoskun/retro-crt-terminal-studio) |
 | 2026-11-11 | [atc-radar-sim](https://github.com/fmcoskun/atc-radar-sim) |
 | 2026-11-06 | [cityscene-web](https://github.com/fmcoskun/cityscene-web) |
