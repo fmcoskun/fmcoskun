@@ -60,6 +60,7 @@ Sorted by creation date, newest first (oluşturulma tarihine göre, en yeniden e
 
 | Created | Repository |
 |---|---|
+| 2026-12-17 | [small-office-nas-lab](https://github.com/fmcoskun/small-office-nas-lab) |
 | 2026-12-16 | [ops-knowledge-hub](https://github.com/fmcoskun/ops-knowledge-hub) |
 | 2026-12-12 | [excel-insight-agent](https://github.com/fmcoskun/excel-insight-agent) |
 | 2026-11-11 | [retro-crt-terminal-studio](https://github.com/fmcoskun/retro-crt-terminal-studio) |
