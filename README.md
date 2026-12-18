@@ -12,6 +12,15 @@ I'm an **IT Manager** with **10+ years of experience** in information technology
 - 🤖 **AI-Assisted Development** — Building scripts and applications with Claude Code, Copilot and ChatGPT
 - 📊 **Data Analysis & Reporting** — Turning data into insights with SQL, Python and AI
 
+## ⭐ Featured Projects
+
+| Project | What it shows |
+|---|---|
+| [ops-knowledge-hub](https://github.com/fmcoskun/ops-knowledge-hub) | Secure multi-agent company knowledge base: department-scoped AI agents, Postgres Row Level Security, hybrid search (full-text + pgvector, RRF), cited answers. Supabase, n8n, Claude/Gemini. |
+| [excel-insight-agent](https://github.com/fmcoskun/excel-insight-agent) | Agentic data analyst for Excel/CSV: self-correcting, AST-sandboxed Pandas code, Streamlit UI, Gemini/OpenAI/Claude. |
+| [small-office-nas-lab](https://github.com/fmcoskun/small-office-nas-lab) | Ubuntu NAS built with Ansible (Samba, Btrfs RAID1, restic, CCTV) and broken on purpose: 14 failure scenarios tested, with logs. |
+| [atc-radar-sim](https://github.com/fmcoskun/atc-radar-sim) | Browser ATC radar simulator around Istanbul Airport, with tests and CI. [Live demo](https://fmcoskun.github.io/atc-radar-sim/) |
+
 ## 🧩 Core Competencies
 
 - IT Infrastructure & Management
