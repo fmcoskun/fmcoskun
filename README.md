@@ -69,6 +69,8 @@ Sorted by creation date, newest first (oluşturulma tarihine göre, en yeniden e
 
 | Created | Repository |
 |---|---|
+| 2026-12-30 | [desert-illustration](https://github.com/fmcoskun/desert-illustration) |
+| 2026-12-30 | [night-hill-illustration](https://github.com/fmcoskun/night-hill-illustration) |
 | 2026-12-30 | [animated-portfolio](https://github.com/fmcoskun/animated-portfolio) |
 | 2026-12-21 | [vehicle-name-normalizer](https://github.com/fmcoskun/vehicle-name-normalizer) |
 | 2026-12-17 | [small-office-nas-lab](https://github.com/fmcoskun/small-office-nas-lab) |
